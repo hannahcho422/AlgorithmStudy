@@ -1,0 +1,7 @@
+A, B = map(int, input().split())
+print(int(A >= B))
+print(int(A > B))
+print(int(B >= A))
+print(int(B > A))
+print(int(A == B))
+print(int(A != B))
